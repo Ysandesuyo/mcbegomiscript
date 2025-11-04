@@ -1,0 +1,29 @@
+{
+    "format_version": 2,
+    "header": {
+        "name": "NikkuSVScripts",
+        "description": "ScriptAPI Test Behavior Pack",
+        "uuid": "c18e3419-680d-47b4-8a1f-79507d587931",
+        "version": [1, 0, 0],
+        "min_engine_version": [1, 21, 0]
+    },
+    "modules": [
+        {
+            "description": " ",
+            "type": "script",
+            "entry": "scripts/index.js",
+            "uuid": "b9b2c56f-b54f-4d84-9d86-011ed5d480fe",
+            "version": [1, 0, 0]
+        }
+    ],
+    "dependencies": [
+        {
+            "module_name": "@minecraft/server",
+            "version": "2.3.0-beta"
+        },
+        {
+            "module_name": "@minecraft/server-ui",
+            "version": "2.1.0-beta"
+        }
+    ]
+}
